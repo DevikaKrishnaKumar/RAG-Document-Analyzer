@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+
+uploads/
+
+.faiss/
+faiss_index/
+
+.env
+
+.ipynb_checkpoints
